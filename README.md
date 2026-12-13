@@ -58,13 +58,6 @@
 <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=flat-square&logo=auth0&logoColor=white"/>
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Elsoltan98&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=Elsoltan98&hide_border=true" alt="GitHub streak"/>
-</p>
-
 ---
 
 <p align="center">📫 Open to interesting frontend & fintech conversations. Reach me on <a href="https://www.linkedin.com/in/soltan98/">LinkedIn</a>.</p>
